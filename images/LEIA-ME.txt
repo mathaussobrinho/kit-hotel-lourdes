@@ -1,0 +1,14 @@
+Fotos ilustrativas da demo (banco livre Unsplash/Pexels).
+Não são fotos oficiais do Kit Hotel Lourdes.
+
+Para trocar pelas fotos reais do hotel, substitua os arquivos mantendo os mesmos nomes:
+
+- hero.jpg      → fachada ou vista do entorno
+- about.jpg     → recepção ou área comum
+- room-1.jpg    → quarto / apartamento
+- room-2.jpg    → quarto / apartamento
+- room-3.jpg    → quarto / suíte
+- amenity.jpg   → recepção, café da manhã ou comodidade
+- city.jpg      → entorno / Lourdes (opcional)
+
+Depois de enviar as fotos reais, remova os selos "Foto ilustrativa" no index.html.
