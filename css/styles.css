@@ -605,7 +605,7 @@ a {
   font-size: 0.92rem;
 }
 
-.whatsapp-float {
+.call-float {
   position: fixed;
   right: 18px;
   bottom: 18px;
@@ -613,7 +613,7 @@ a {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: #25d366;
+  background: var(--green);
   color: white;
   display: grid;
   place-items: center;
@@ -621,9 +621,9 @@ a {
   text-decoration: none;
 }
 
-.whatsapp-float svg {
-  width: 30px;
-  height: 30px;
+.call-float svg {
+  width: 28px;
+  height: 28px;
 }
 
 .sr-only {
